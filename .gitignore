@@ -1,0 +1,5 @@
+data/*.db
+data/*.db-*
+backup/*.db
+__pycache__/
+*.pyc
